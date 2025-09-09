@@ -1,0 +1,7 @@
+Options -Indexes
+<Files "*">
+    Require all denied
+</Files>
+<Files "process-form.php">
+    Require all granted
+</Files>

@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Flávia Belluci - Massoterapia e Bem-estar</title>
+        <meta name="description"
+            content="Massoterapia profissional com técnicas especializadas para seu bem-estar e relaxamento. Agende sua sessão com Flávia Belluci.">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <!-- reCAPTCHA v3 - Colocar AQUI a sua chave real -->
+        <!-- <script
+            src="https://www.google.com/recaptcha/api.js?render=6Lf7esMrAAAAAF19XmZ2Wn-T2leHL5D1i4w_8q_y"></script> -->
+            <!-- Substituir temporariamente -->
+<script src="https://www.google.com/recaptcha/api.js?render=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI"></script>
+        <link rel="stylesheet" href="./assets/css/styles.css">
+    </head>
+
+    <body class="bg-gray-50">
+        <!-- Scroll Progress Bar -->
+        <div class="scroll-progress"></div>
+
+        <!-- Navigation -->
+        <nav class="fixed w-full bg-white/90 backdrop-blur-sm z-50 shadow-sm">
+            <div class="container mx-auto px-4 py-4">
+                <div class="flex justify-between items-center">
+                    <div class="flex items-center space-x-2">
+                        <div
+                            class="w-10 h-10 gradient-primary rounded-full flex items-center justify-center">
+                            <i class="fas fa-spa text-white"></i>
+                        </div>
+                        <span
+                            class="font-cursive text-3xl font-semibold text-gray-800">Flávia
+                            Belluci</span>
+                    </div>
+                    <div class="hidden md:flex space-x-8">
+                        <a href="#inicio"
+                            class="text-gray-700 hover:text-primary transition-colors">Início</a>
+                        <a href="#sobre"
+                            class="text-gray-700 hover:text-primary transition-colors">Sobre</a>
+                        <a href="#servicos"
+                            class="text-gray-700 hover:text-primary transition-colors">Serviços</a>
+                        <a href="#depoimentos"
+                            class="text-gray-700 hover:text-primary transition-colors">Depoimentos</a>
+                        <a href="#contato"
+                            class="text-gray-700 hover:text-primary transition-colors">Contato</a>
+                    </div>
+                    <button id="mobileMenu" class="md:hidden">
+                        <i class="fas fa-bars text-gray-700"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- WhatsApp Float Button -->
+        <a
+            href="https://wa.me/5511999999999?text=Olá! Gostaria de agendar uma sessão de massoterapia 😊"
+            target="_blank"
+            class="whatsapp-float">
+            <i class="fab fa-whatsapp whatsapp-icon"></i>
+            <span class="whatsapp-text">Vamos conversar?</span>
+        </a>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenuContent" class="fixed inset-0 bg-white z-40 hidden">
+            <div
+                class="flex flex-col items-center justify-center h-full space-y-8">
+                <a href="#inicio"
+                    class="text-2xl text-gray-700 hover:text-primary transition-colors mobile-menu-link">Início</a>
+                <a href="#sobre"
+                    class="text-2xl text-gray-700 hover:text-primary transition-colors mobile-menu-link">Sobre</a>
+                <a href="#servicos"
+                    class="text-2xl text-gray-700 hover:text-primary transition-colors mobile-menu-link">Serviços</a>
+                <a href="#depoimentos"
+                    class="text-2xl text-gray-700 hover:text-primary transition-colors mobile-menu-link">Depoimentos</a>
+                <a href="#contato"
+                    class="text-2xl text-gray-700 hover:text-primary transition-colors mobile-menu-link">Contato</a>
+            </div>
+        </div>
+
+        <!-- Hero Section -->
+        <section id="inicio"
+            class="hero-bg min-h-screen flex items-center justify-center text-white relative overflow-hidden">
+            <div class="absolute inset-0 bg-black opacity-20"></div>
+            <div class="container mx-auto px-4 z-10 text-center">
+                <div class="max-w-4xl mx-auto">
+                    <div class="floating-animation mb-8">
+                        <svg width="120" height="120" viewBox="0 0 120 120"
+                            class="mx-auto">
+                            <rect width="120" height="120" rx="20"
+                                fill="rgba(255,255,255,0.1)"
+                                stroke="rgba(255,255,255,0.3)"
+                                stroke-width="2" />
+                            <text x="60" y="75" text-anchor="middle"
+                                fill="white" font-size="48">🌿</text>
+                        </svg>
+                    </div>
+                    <h1
+                        class="font-cursive text-5xl md:text-7xl font-bold mb-6 slide-in-left">
+                        Bem-estar e <br><span
+                            class="text-yellow-300">Renovação</span>
+                    </h1>
+                    <p
+                        class="text-xl md:text-2xl mb-8 text-gray-200 max-w-2xl mx-auto slide-in-right">
+                        Desperte seu potencial de relaxamento com técnicas
+                        especializadas de massoterapia
+                    </p>
+                    <div
+                        class="space-y-4 md:space-y-0 md:space-x-4 md:flex md:justify-center scale-in">
+                        <button onclick="openModal()"
+                            class="btn-primary text-white px-8 py-4 rounded-full font-semibold text-lg shadow-lg">
+                            Agendar Sessão
+                        </button>
+                        <a href="#servicos"
+                            class="inline-block bg-white/20 backdrop-blur-sm text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white/30 transition-all">
+                            Conhecer Serviços
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+                <i class="fas fa-chevron-down text-white text-2xl"></i>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="sobre" class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="max-w-6xl mx-auto">
+                    <div class="grid md:grid-cols-2 gap-12 items-center">
+                        <div class="slide-in-left">
+                            <h2
+                                class="font-cursive text-4xl md:text-5xl font-bold text-gray-800 mb-6">
+                                Sobre <span class="text-primary">Flávia
+                                    Belluci</span>
+                            </h2>
+                            <p
+                                class="text-lg text-gray-600 mb-6 leading-relaxed">
+                                Com mais de 8 anos de experiência em
+                                massoterapia, dedico-me a proporcionar momentos
+                                únicos de relaxamento e bem-estar. Especializada
+                                em técnicas tradicionais e modernas, cada sessão
+                                é personalizada para suas necessidades
+                                específicas.
+                            </p>
+                            <div class="space-y-4">
+                                <div
+                                    class="flex items-center space-x-3 fade-in stagger-1">
+                                    <div
+                                        class="w-6 h-6 bg-accent rounded-full flex items-center justify-center">
+                                        <i
+                                            class="fas fa-check text-secondary text-sm"></i>
+                                    </div>
+                                    <span class="text-gray-700">Certificada em
+                                        Massoterapia Clínica</span>
+                                </div>
+                                <div
+                                    class="flex items-center space-x-3 fade-in stagger-2">
+                                    <div
+                                        class="w-6 h-6 bg-accent rounded-full flex items-center justify-center">
+                                        <i
+                                            class="fas fa-check text-secondary text-sm"></i>
+                                    </div>
+                                    <span class="text-gray-700">Especialização
+                                        em Técnicas de Relaxamento</span>
+                                </div>
+                                <div
+                                    class="flex items-center space-x-3 fade-in stagger-3">
+                                    <div
+                                        class="w-6 h-6 bg-accent rounded-full flex items-center justify-center">
+                                        <i
+                                            class="fas fa-check text-secondary text-sm"></i>
+                                    </div>
+                                    <span class="text-gray-700">Mais de 1000
+                                        clientes atendidos</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="slide-in-right">
+                            <div class="relative parallax-bg">
+                                <svg width="100%" height="400"
+                                    viewBox="0 0 400 400"
+                                    class="rounded-2xl shadow-2xl">
+                                    <defs>
+                                        <lineargradient id="imgGrad" x1="0%"
+                                            y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%"
+                                                style="stop-color:#9fafa5;stop-opacity:0.8" />
+                                            <stop offset="100%"
+                                                style="stop-color:#7a8b80;stop-opacity:0.8" />
+                                        </lineargradient>
+                                    </defs>
+                                    <rect width="400" height="400" rx="20"
+                                        fill="url(#imgGrad)" />
+                                    <text x="200" y="180" text-anchor="middle"
+                                        fill="white" font-size="16"
+                                        opacity="0.8">Foto Profissional</text>
+                                    <text x="200" y="200" text-anchor="middle"
+                                        fill="white" font-size="16"
+                                        opacity="0.8">Flávia Belluci</text>
+                                    <text x="200" y="230" text-anchor="middle"
+                                        fill="white" font-size="64">👩‍⚕️</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="servicos" class="py-20 gradient-bg">
+            <div class="container mx-auto px-4">
+                <div class="max-w-6xl mx-auto">
+                    <div class="text-center mb-16 fade-in">
+                        <h2
+                            class="font-cursive text-4xl md:text-5xl font-bold text-gray-800 mb-6">
+                            Nossos <span class="text-primary">Serviços</span>
+                        </h2>
+                        <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                            Oferecemos uma variedade de técnicas especializadas
+                            para atender suas necessidades de relaxamento e
+                            bem-estar
+                        </p>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <div
+                            class="bg-white rounded-2xl p-8 shadow-lg card-hover scale-in stagger-1">
+                            <div
+                                class="service-icon w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+                                <i class="fas fa-spa text-white text-2xl"></i>
+                            </div>
+                            <h3
+                                class="font-cursive text-2xl font-semibold mb-4 text-gray-800">Massoterapia
+                                Relaxante</h3>
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                Técnica suave e envolvente para alívio do
+                                estresse e tensão muscular, proporcionando
+                                relaxamento profundo.
+                            </p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-primary">R$
+                                    120</span>
+                                <span class="text-gray-500">60 min</span>
+                            </div>
+                        </div>
+
+                        <div
+                            class="bg-white rounded-2xl p-8 shadow-lg card-hover scale-in stagger-2">
+                            <div
+                                class="service-icon w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+                                <i
+                                    class="fas fa-dumbbell text-white text-2xl"></i>
+                            </div>
+                            <h3
+                                class="font-cursive text-2xl font-semibold mb-4 text-gray-800">Massoterapia
+                                Terapêutica</h3>
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                Focada no tratamento de dores específicas e
+                                recuperação muscular, ideal para atletas e
+                                pessoas ativas.
+                            </p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-primary">R$
+                                    150</span>
+                                <span class="text-gray-500">90 min</span>
+                            </div>
+                        </div>
+
+                        <div
+                            class="bg-white rounded-2xl p-8 shadow-lg card-hover scale-in stagger-3">
+                            <div
+                                class="service-icon w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+                                <i class="fas fa-leaf text-white text-2xl"></i>
+                            </div>
+                            <h3
+                                class="font-cursive text-2xl font-semibold mb-4 text-gray-800">Aromaterapia</h3>
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                Combinação de massoterapia com óleos essenciais
+                                para equilíbrio emocional e bem-estar completo.
+                            </p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-primary">R$
+                                    140</span>
+                                <span class="text-gray-500">75 min</span>
+                            </div>
+                        </div>
+
+                        <div
+                            class="bg-white rounded-2xl p-8 shadow-lg card-hover scale-in stagger-4">
+                            <div
+                                class="service-icon w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+                                <i class="fas fa-fire text-white text-2xl"></i>
+                            </div>
+                            <h3
+                                class="font-cursive text-2xl font-semibold mb-4 text-gray-800">Pedras
+                                Quentes</h3>
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                Técnica ancestral com pedras aquecidas para
+                                relaxamento profundo e melhora da circulação
+                                sanguínea.
+                            </p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-primary">R$
+                                    160</span>
+                                <span class="text-gray-500">90 min</span>
+                            </div>
+                        </div>
+
+                        <div
+                            class="bg-white rounded-2xl p-8 shadow-lg card-hover scale-in stagger-5">
+                            <div
+                                class="service-icon w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+                                <i class="fas fa-hands text-white text-2xl"></i>
+                            </div>
+                            <h3
+                                class="font-cursive text-2xl font-semibold mb-4 text-gray-800">Reflexologia</h3>
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                Massoterapia nos pés estimulando pontos reflexos
+                                para promover equilíbrio e bem-estar geral do
+                                corpo.
+                            </p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-primary">R$
+                                    100</span>
+                                <span class="text-gray-500">45 min</span>
+                            </div>
+                        </div>
+
+                        <div
+                            class="bg-white rounded-2xl p-8 shadow-lg card-hover scale-in stagger-6">
+                            <div
+                                class="service-icon w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+                                <i class="fas fa-heart text-white text-2xl"></i>
+                            </div>
+                            <h3
+                                class="font-cursive text-2xl font-semibold mb-4 text-gray-800">Massoterapia
+                                para Casais</h3>
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                Experiência especial para casais compartilharem
+                                momentos de relaxamento e conexão em ambiente
+                                privativo.
+                            </p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-primary">R$
+                                    220</span>
+                                <span class="text-gray-500">60 min</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="depoimentos" class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="max-w-6xl mx-auto">
+                    <div class="text-center mb-16 fade-in">
+                        <h2
+                            class="font-cursive text-4xl md:text-5xl font-bold text-gray-800 mb-6">
+                            O que dizem nossos <span
+                                class="text-primary">clientes</span>
+                        </h2>
+                        <p class="text-lg text-gray-600">
+                            Experiências reais de pessoas que encontraram
+                            bem-estar e relaxamento conosco
+                        </p>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <div
+                            class="bg-white rounded-2xl p-8 shadow-lg border border-accent slide-in-left stagger-1">
+                            <div class="flex items-center mb-4">
+                                <div class="flex text-yellow-400">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 italic mb-6">
+                                "Experiência incrível! A Flávia tem um toque especial que realmente alivia todas as tensões. Saio de lá renovada e com energia positiva."
+                            </p>
+                            <div class="flex items-center">
+                                <div
+                                    class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mr-4">
+                                    <span
+                                        class="text-secondary font-semibold">MR</span>
+                                </div>
+                                <div>
+                                    <h4
+                                        class="font-semibold text-gray-800">Maria
+                                        Rosa</h4>
+                                    <p class="text-gray-500 text-sm">Cliente há
+                                        2 anos</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="bg-white rounded-2xl p-8 shadow-lg border border-accent scale-in stagger-2">
+                            <div class="flex items-center mb-4">
+                                <div class="flex text-yellow-400">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 italic mb-6">
+                                "Profissional excepcional! Depois das sessões de massoterapia, minhas dores nas costas sumiram completamente. Super recomendo!"
+                            </p>
+                            <div class="flex items-center">
+                                <div
+                                    class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mr-4">
+                                    <span
+                                        class="text-secondary font-semibold">JS</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">João
+                                        Santos</h4>
+                                    <p class="text-gray-500 text-sm">Cliente há
+                                        1 ano</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="bg-white rounded-2xl p-8 shadow-lg border border-accent slide-in-right stagger-3">
+                            <div class="flex items-center mb-4">
+                                <div class="flex text-yellow-400">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 italic mb-6">
+                                "Ambiente acolhedor e tratamento personalizado. A massoterapia de pedras quentes é simplesmente divina. Voltarei sempre!"
+                            </p>
+                            <div class="flex items-center">
+                                <div
+                                    class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mr-4">
+                                    <span
+                                        class="text-secondary font-semibold">CF</span>
+                                </div>
+                                <div>
+                                    <h4
+                                        class="font-semibold text-gray-800">Carla
+                                        Ferreira</h4>
+                                    <p class="text-gray-500 text-sm">Cliente há
+                                        6 meses</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contato" class="py-20 gradient-bg">
+            <div class="container mx-auto px-4">
+                <div class="max-w-6xl mx-auto">
+                    <div class="text-center mb-16 fade-in">
+                        <h2
+                            class="font-cursive text-4xl md:text-5xl font-bold text-gray-800 mb-6">
+                            Entre em <span class="text-primary">Contato</span>
+                        </h2>
+                        <p class="text-lg text-gray-600">
+                            Pronto para uma experiência de bem-estar única?
+                            Agende sua sessão hoje mesmo
+                        </p>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-12">
+                        <div class="slide-in-left">
+                            <div class="bg-white rounded-2xl p-8 shadow-lg">
+                                <h3
+                                    class="font-cursive text-2xl font-semibold mb-6 text-gray-800">Informações
+                                    de Contato</h3>
+
+                                <div class="space-y-6">
+                                    <div class="flex items-center space-x-4">
+                                        <div
+                                            class="w-12 h-12 bg-accent rounded-full flex items-center justify-center">
+                                            <i
+                                                class="fas fa-phone text-secondary"></i>
+                                        </div>
+                                        <div>
+                                            <p
+                                                class="font-semibold text-gray-800">Telefone</p>
+                                            <p class="text-gray-600">(11)
+                                                99999-9999</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-center space-x-4">
+                                        <div
+                                            class="w-12 h-12 bg-accent rounded-full flex items-center justify-center">
+                                            <i
+                                                class="fas fa-envelope text-secondary"></i>
+                                        </div>
+                                        <div>
+                                            <p
+                                                class="font-semibold text-gray-800">Email</p>
+                                            <p
+                                                class="text-gray-600">contato@flaviabelluci.com</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-center space-x-4">
+                                        <div
+                                            class="w-12 h-12 bg-accent rounded-full flex items-center justify-center">
+                                            <i
+                                                class="fas fa-map-marker-alt text-secondary"></i>
+                                        </div>
+                                        <div>
+                                            <p
+                                                class="font-semibold text-gray-800">Endereço</p>
+                                            <p class="text-gray-600">Rua das
+                                                Flores, 123<br>Centro, São Paulo
+                                                - SP</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-center space-x-4">
+                                        <div
+                                            class="w-12 h-12 bg-accent rounded-full flex items-center justify-center">
+                                            <i
+                                                class="fas fa-clock text-secondary"></i>
+                                        </div>
+                                        <div>
+                                            <p
+                                                class="font-semibold text-gray-800">Horário
+                                                de Funcionamento</p>
+                                            <p class="text-gray-600">Segunda à
+                                                Sexta: 9h às 19h<br>Sábado: 9h
+                                                às 17h</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="mt-8 pt-6 border-t border-gray-200">
+                                    <h4
+                                        class="font-semibold text-gray-800 mb-4">Redes
+                                        Sociais</h4>
+                                    <div class="flex space-x-4">
+                                        <a href="#"
+                                            class="w-10 h-10 bg-accent rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                                            <i
+                                                class="fab fa-instagram text-secondary"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="w-10 h-10 bg-accent rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                                            <i
+                                                class="fab fa-facebook text-secondary"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="w-10 h-10 bg-accent rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                                            <i
+                                                class="fab fa-whatsapp text-secondary"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="slide-in-right">
+                            <div class="bg-white rounded-2xl p-8 shadow-lg">
+                                <h3
+                                    class="font-cursive text-2xl font-semibold mb-6 text-gray-800">Agende
+                                    sua Sessão</h3>
+
+                                <form id="contactForm" class="space-y-6">
+                                    <div class="grid md:grid-cols-2 gap-4">
+                                        <div>
+                                            <label for="nome"
+                                                class="block text-sm font-medium text-gray-700 mb-2">Nome
+                                                Completo *</label>
+                                            <input type="text" id="nome"
+                                                name="nome" required
+                                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-all">
+                                        </div>
+                                        <div>
+                                            <label for="telefone"
+                                                class="block text-sm font-medium text-gray-700 mb-2">Telefone
+                                                *</label>
+                                            <input type="tel" id="telefone"
+                                                name="telefone" required
+                                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-all">
+                                        </div>
+                                    </div>
+
+                                    <div>
+                                        <label for="email"
+                                            class="block text-sm font-medium text-gray-700 mb-2">Email
+                                            *</label>
+                                        <input type="email" id="email"
+                                            name="email" required
+                                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-all">
+                                    </div>
+
+                                    <div class="grid md:grid-cols-2 gap-4">
+                                        <div>
+                                            <label for="servico"
+                                                class="block text-sm font-medium text-gray-700 mb-2">Serviço
+                                                de Interesse</label>
+                                            <select id="servico" name="servico"
+                                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-all">
+                                                <option value>Selecione um
+                                                    serviço</option>
+                                                <option
+                                                    value="relaxante">Massoterapia
+                                                    Relaxante</option>
+                                                <option
+                                                    value="terapeutica">Massoterapia
+                                                    Terapêutica</option>
+                                                <option
+                                                    value="aromaterapia">Aromaterapia</option>
+                                                <option value="pedras">Pedras
+                                                    Quentes</option>
+                                                <option
+                                                    value="reflexologia">Reflexologia</option>
+                                                <option
+                                                    value="casais">Massoterapia
+                                                    para Casais</option>
+                                            </select>
+                                        </div>
+                                        <div>
+                                            <label for="data"
+                                                class="block text-sm font-medium text-gray-700 mb-2">Data
+                                                Preferida</label>
+                                            <input type="date" id="data"
+                                                name="data"
+                                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-all">
+                                        </div>
+                                    </div>
+
+                                    <div>
+                                        <label for="mensagem"
+                                            class="block text-sm font-medium text-gray-700 mb-2">Mensagem</label>
+                                        <textarea id="mensagem" name="mensagem"
+                                            rows="4"
+                                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-all"
+                                            placeholder="Conte-nos sobre suas necessidades específicas ou preferências..."></textarea>
+                                    </div>
+
+                                    <!-- LGPD Compliance -->
+                                    <div
+                                        class="space-y-4 p-4 bg-gray-50 rounded-lg">
+                                        <h4
+                                            class="font-semibold text-gray-800 text-sm">Proteção
+                                            de Dados Pessoais (LGPD)</h4>
+
+                                        <div class="flex items-start space-x-3">
+                                            <input type="checkbox"
+                                                id="consent_processing"
+                                                name="consent_processing"
+                                                required
+                                                class="checkbox-custom mt-1">
+                                            <label for="consent_processing"
+                                                class="text-sm text-gray-600 leading-relaxed">
+                                                Concordo com o processamento dos
+                                                meus dados pessoais para fins de
+                                                agendamento e comunicação sobre
+                                                os serviços de massoterapia. *
+                                            </label>
+                                        </div>
+
+                                        <div class="flex items-start space-x-3">
+                                            <input type="checkbox"
+                                                id="consent_marketing"
+                                                name="consent_marketing"
+                                                class="checkbox-custom mt-1">
+                                            <label for="consent_marketing"
+                                                class="text-sm text-gray-600 leading-relaxed">
+                                                Aceito receber comunicações
+                                                promocionais sobre novos
+                                                serviços e ofertas especiais
+                                                (opcional).
+                                            </label>
+                                        </div>
+
+                                        <p class="text-xs text-gray-500">
+                                            Seus dados serão tratados conforme
+                                            nossa
+                                            <button type="button"
+                                                onclick="openPrivacyModal()"
+                                                class="text-primary hover:underline">Política
+                                                de Privacidade</button>.
+                                            Você pode solicitar a exclusão ou
+                                            alteração dos seus dados a qualquer
+                                            momento.
+                                        </p>
+                                    </div>
+
+                                    <button type="submit"
+                                        class="w-full btn-primary text-white py-4 rounded-lg font-semibold text-lg transition-all">
+                                        <i
+                                            class="fas fa-calendar-check mr-2"></i>
+                                        Enviar Solicitação
+                                    </button>
+
+                                    <p
+                                        class="text-sm text-gray-500 text-center">
+                                        Responderemos em até 24 horas para
+                                        confirmar seu agendamento
+                                    </p>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-gray-900 text-white py-12">
+            <div class="container mx-auto px-4">
+                <div class="max-w-6xl mx-auto">
+                    <div class="grid md:grid-cols-4 gap-8">
+                        <div class="md:col-span-2">
+                            <div class="flex items-center space-x-2 mb-4">
+                                <div
+                                    class="w-10 h-10 gradient-primary rounded-full flex items-center justify-center">
+                                    <i class="fas fa-spa text-white"></i>
+                                </div>
+                                <span
+                                    class="font-cursive text-2xl font-semibold">Flávia
+                                    Belluci</span>
+                            </div>
+                            <p class="text-gray-400 mb-4 max-w-md">
+                                Especialista em massoterapia dedicada a
+                                proporcionar momentos únicos de relaxamento e
+                                bem-estar para você.
+                            </p>
+                            <div class="flex space-x-4">
+                                <a href="#"
+                                    class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#"
+                                    class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                                    <i class="fab fa-facebook"></i>
+                                </a>
+                                <a href="#"
+                                    class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                                    <i class="fab fa-whatsapp"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h3 class="font-semibold text-lg mb-4">Links
+                                Rápidos</h3>
+                            <ul class="space-y-2">
+                                <li><a href="#inicio"
+                                        class="text-gray-400 hover:text-white transition-colors">Início</a></li>
+                                <li><a href="#sobre"
+                                        class="text-gray-400 hover:text-white transition-colors">Sobre</a></li>
+                                <li><a href="#servicos"
+                                        class="text-gray-400 hover:text-white transition-colors">Serviços</a></li>
+                                <li><a href="#depoimentos"
+                                        class="text-gray-400 hover:text-white transition-colors">Depoimentos</a></li>
+                                <li><a href="#contato"
+                                        class="text-gray-400 hover:text-white transition-colors">Contato</a></li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h3
+                                class="font-semibold text-lg mb-4">Informações</h3>
+                            <ul class="space-y-2 text-gray-400">
+                                <li><i class="fas fa-phone mr-2"></i>(11)
+                                    99999-9999</li>
+                                <li><i
+                                        class="fas fa-envelope mr-2"></i>contato@flaviabelluci.com</li>
+                                <li><i
+                                        class="fas fa-map-marker-alt mr-2"></i>Centro,
+                                    São Paulo - SP</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="border-t border-gray-800 mt-8 pt-8">
+                        <div
+                            class="flex flex-col md:flex-row justify-between items-center">
+                            <div class="flex flex-col items-start">
+                                <p class="text-gray-400 text-sm mb-2">
+                                    © 2025 Flávia Belluci Massoterapia. Todos os
+                                    direitos reservados.
+                                </p>
+                                <!-- reCAPTCHA Notice - Minimalista no rodapé, lado esquerdo -->
+                                <div class="recaptcha-notice">
+                                    Este site é protegido pelo reCAPTCHA e a
+                                    <a
+                                        href="https://policies.google.com/privacy"
+                                        target="_blank" rel="noopener">Política
+                                        de Privacidade</a> e
+                                    <a href="https://policies.google.com/terms"
+                                        target="_blank" rel="noopener">Termos de
+                                        Serviço</a>
+                                    do Google se aplicam.
+                                </div>
+                            </div>
+
+                            <div
+                                class="flex flex-col items-center md:items-end space-y-3 mt-4 md:mt-0">
+                                <div class="flex space-x-4">
+                                    <button onclick="openPrivacyModal()"
+                                        class="text-gray-400 hover:text-white text-sm transition-colors">
+                                        Política de Privacidade
+                                    </button>
+                                    <button onclick="openTermsModal()"
+                                        class="text-gray-400 hover:text-white text-sm transition-colors">
+                                        Termos de Uso
+                                    </button>
+                                </div>
+
+                                <!-- Desenvolvido por DHARMA Labs -->
+                                <a href="https://www.dharmalabs.com.br"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="flex items-center space-x-2 text-gray-400 hover:text-gray-300 text-sm transition-colors group">
+                                    <span>Desenvolvido com</span>
+                                    <i
+                                        class="text-purple-500 fa-solid fa-heart fa-beat"
+                                        style="--fa-animation-duration: 2s;"></i>
+                                    <span>por</span>
+                                    <div class="flex items-center space-x-1">
+                                        <img
+                                            src="./assets/images/dharma/logo.svg"
+                                            alt="Dharma Labs"
+                                            class="w-7 h-7 transition-transform group-hover:scale-105" />
+                                        <div
+                                            class="flex items-baseline space-x-1">
+                                            <span
+                                                class="gradient-text text-base font-bold">DHARMA</span>
+                                            <span
+                                                class="text-gray-400 group-hover:text-gray-300 text-xs transition-colors">Labs</span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Booking Modal -->
+        <div id="bookingModal" class="modal">
+            <div class="modal-content">
+                <div
+                    class="flex justify-between items-center p-6 border-b border-gray-200">
+                    <h2
+                        class="text-2xl font-cursive font-semibold text-gray-800">Agendar
+                        Sessão</h2>
+                    <button onclick="closeModal()"
+                        class="text-gray-400 hover:text-gray-600 text-2xl">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="p-6">
+                    <form id="bookingForm" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="modal_nome"
+                                    class="block text-sm font-medium text-gray-700 mb-2">Nome
+                                    Completo *</label>
+                                <input type="text" id="modal_nome" name="nome"
+                                    required
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-all">
+                            </div>
+                            <div>
+                                <label for="modal_telefone"
+                                    class="block text-sm font-medium text-gray-700 mb-2">Telefone
+                                    *</label>
+                                <input type="tel" id="modal_telefone"
+                                    name="telefone" required
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-all">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="modal_email"
+                                class="block text-sm font-medium text-gray-700 mb-2">Email
+                                *</label>
+                            <input type="email" id="modal_email" name="email"
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-all">
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="modal_servico"
+                                    class="block text-sm font-medium text-gray-700 mb-2">Serviço
+                                    *</label>
+                                <select id="modal_servico" name="servico"
+                                    required
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-all">
+                                    <option value>Selecione um serviço</option>
+                                    <option value="relaxante">Massoterapia
+                                        Relaxante - R$ 120</option>
+                                    <option value="terapeutica">Massoterapia
+                                        Terapêutica - R$ 150</option>
+                                    <option value="aromaterapia">Aromaterapia -
+                                        R$ 140</option>
+                                    <option value="pedras">Pedras Quentes - R$
+                                        160</option>
+                                    <option value="reflexologia">Reflexologia -
+                                        R$ 100</option>
+                                    <option value="casais">Massoterapia para
+                                        Casais - R$ 220</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="modal_data"
+                                    class="block text-sm font-medium text-gray-700 mb-2">Data
+                                    Preferida *</label>
+                                <input type="date" id="modal_data" name="data"
+                                    required
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-all">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="modal_horario"
+                                class="block text-sm font-medium text-gray-700 mb-2">Horário
+                                Preferido *</label>
+                            <select id="modal_horario" name="horario" required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-all">
+                                <option value>Selecione um horário</option>
+                                <option value="09:00">09:00</option>
+                                <option value="10:00">10:00</option>
+                                <option value="11:00">11:00</option>
+                                <option value="14:00">14:00</option>
+                                <option value="15:00">15:00</option>
+                                <option value="16:00">16:00</option>
+                                <option value="17:00">17:00</option>
+                                <option value="18:00">18:00</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="modal_observacoes"
+                                class="block text-sm font-medium text-gray-700 mb-2">Observações</label>
+                            <textarea id="modal_observacoes" name="observacoes"
+                                rows="3"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-all"
+                                placeholder="Alguma observação específica sobre sua condição de saúde ou preferências..."></textarea>
+                        </div>
+
+                        <!-- LGPD Modal -->
+                        <div class="space-y-4 p-4 bg-gray-50 rounded-lg">
+                            <h4
+                                class="font-semibold text-gray-800 text-sm">Consentimento
+                                LGPD</h4>
+
+                            <div class="flex items-start space-x-3">
+                                <input type="checkbox" id="modal_consent"
+                                    name="consent" required
+                                    class="checkbox-custom mt-1">
+                                <label for="modal_consent"
+                                    class="text-sm text-gray-600">
+                                    Concordo com o processamento dos meus dados
+                                    pessoais conforme a Política de Privacidade.
+                                    *
+                                </label>
+                            </div>
+
+                            <div class="flex items-start space-x-3">
+                                <input type="checkbox" id="modal_marketing"
+                                    name="marketing"
+                                    class="checkbox-custom mt-1">
+                                <label for="modal_marketing"
+                                    class="text-sm text-gray-600">
+                                    Aceito receber comunicações promocionais
+                                    (opcional).
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="flex space-x-4">
+                            <button type="button" onclick="closeModal()"
+                                class="flex-1 bg-gray-200 text-gray-800 py-3 rounded-lg font-semibold hover:bg-gray-300 transition-colors">
+                                Cancelar
+                            </button>
+
+                            <button type="submit"
+                                class="flex-1 btn-primary text-white py-3 rounded-lg font-semibold">
+                                Confirmar Agendamento
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Privacy Policy Modal -->
+        <div id="privacyModal" class="modal">
+            <div class="modal-content">
+                <div
+                    class="flex justify-between items-center p-6 border-b border-gray-200">
+                    <h2
+                        class="text-2xl font-cursive font-semibold text-gray-800">Política
+                        de Privacidade</h2>
+                    <button onclick="closePrivacyModal()"
+                        class="text-gray-400 hover:text-gray-600 text-2xl">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="p-6 max-h-96 overflow-y-auto">
+                    <div class="space-y-4 text-gray-600">
+                        <p><strong>Última atualização:</strong> Janeiro de
+                            2025</p>
+
+                        <h3 class="text-lg font-semibold text-gray-800">1. Dados
+                            Coletados</h3>
+                        <p>Coletamos apenas as informações necessárias para
+                            prestação dos nossos serviços: nome, telefone,
+                            email, preferências de serviços e observações de
+                            saúde relevantes.</p>
+
+                        <h3 class="text-lg font-semibold text-gray-800">2.
+                            Finalidade do Tratamento</h3>
+                        <p>Seus dados são utilizados exclusivamente para:
+                            agendamento de sessões, comunicação sobre serviços,
+                            e quando autorizado, envio de ofertas
+                            promocionais.</p>
+
+                        <h3 class="text-lg font-semibold text-gray-800">3.
+                            Segurança</h3>
+                        <p>Implementamos medidas técnicas e organizacionais para
+                            proteger seus dados contra acesso não autorizado,
+                            alteração, divulgação ou destruição.</p>
+
+                        <h3 class="text-lg font-semibold text-gray-800">4. Seus
+                            Direitos</h3>
+                        <p>Você tem direito a: acessar, corrigir, excluir seus
+                            dados, solicitar portabilidade e revogar
+                            consentimento a qualquer momento.</p>
+
+                        <h3 class="text-lg font-semibold text-gray-800">5.
+                            Contato</h3>
+                        <p>Para exercer seus direitos ou esclarecer dúvidas
+                            sobre o tratamento dos seus dados, entre em contato
+                            conosco através do email:
+                            contato@flaviabelluci.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Terms Modal -->
+        <div id="termsModal" class="modal">
+            <div class="modal-content">
+                <div
+                    class="flex justify-between items-center p-6 border-b border-gray-200">
+                    <h2
+                        class="text-2xl font-cursive font-semibold text-gray-800">Termos
+                        de Uso</h2>
+                    <button onclick="closeTermsModal()"
+                        class="text-gray-400 hover:text-gray-600 text-2xl">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="p-6 max-h-96 overflow-y-auto">
+                    <div class="space-y-4 text-gray-600">
+                        <p><strong>Última atualização:</strong> Janeiro de
+                            2025</p>
+
+                        <h3 class="text-lg font-semibold text-gray-800">1.
+                            Aceitação dos Termos</h3>
+                        <p>Ao utilizar nossos serviços, você concorda com estes
+                            termos de uso e nossa política de privacidade.</p>
+
+                        <h3 class="text-lg font-semibold text-gray-800">2.
+                            Serviços Oferecidos</h3>
+                        <p>Oferecemos serviços de massoterapia e bem-estar.
+                            Todos os serviços são prestados por profissionais
+                            qualificados.</p>
+
+                        <h3 class="text-lg font-semibold text-gray-800">3.
+                            Agendamentos</h3>
+                        <p>Agendamentos devem ser feitos com antecedência mínima
+                            de 24 horas. Cancelamentos devem ser comunicados com
+                            pelo menos 4 horas de antecedência.</p>
+
+                        <h3 class="text-lg font-semibold text-gray-800">4.
+                            Responsabilidades</h3>
+                        <p>É importante informar sobre condições de saúde
+                            relevantes. Nossos serviços não substituem
+                            tratamento médico profissional.</p>
+
+                        <h3 class="text-lg font-semibold text-gray-800">5.
+                            Pagamento</h3>
+                        <p>Os pagamentos podem ser realizados em dinheiro,
+                            cartão de débito ou crédito no momento da
+                            sessão.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script>
+'use strict';
+
+// =============================================================================
+// CONFIGURAÇÕES GLOBAIS
+// =============================================================================
+const CONFIG = {
+    RECAPTCHA_SITE_KEY: '6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI',
+    API_URL: '/api/process-form.php',
+    RECAPTCHA_DELAY: 500, // ms para evitar detecção de bot
+    WHATSAPP_SHOW_DURATION: 3000 // ms
+};
+
+// =============================================================================
+// MÓDULO RECAPTCHA
+// =============================================================================
+const RecaptchaModule = {
+    ready: false,
+    pendingExecutions: 0,
+
+    init() {
+        window.addEventListener('load', () => {
+            if (typeof grecaptcha !== 'undefined') {
+                grecaptcha.ready(() => {
+                    this.ready = true;
+                    console.log('reCAPTCHA inicializado');
+                });
+            } else {
+                console.warn('reCAPTCHA não encontrado');
+            }
+        });
+    },
+
+    async execute(action) {
+        return new Promise((resolve, reject) => {
+            if (!this.ready) {
+                console.warn('reCAPTCHA não está pronto, usando bypass');
+                resolve('dev_bypass');
+                return;
+            }
+
+            if (this.pendingExecutions > 0) {
+                reject(new Error('Aguarde a execução anterior'));
+                return;
+            }
+
+            this.pendingExecutions++;
+
+            setTimeout(() => {
+                grecaptcha.execute(CONFIG.RECAPTCHA_SITE_KEY, { action })
+                    .then(token => {
+                        this.pendingExecutions--;
+                        if (token && token.length > 0) {
+                            console.log(`reCAPTCHA token obtido para action: ${action}`);
+                            resolve(token);
+                        } else {
+                            console.warn('Token reCAPTCHA inválido, usando bypass');
+                            resolve('dev_bypass');
+                        }
+                    })
+                    .catch(error => {
+                        this.pendingExecutions--;
+                        console.warn('Erro reCAPTCHA, usando bypass:', error.message);
+                        resolve('dev_bypass');
+                    });
+            }, CONFIG.RECAPTCHA_DELAY);
+        });
+    }
+};
+
+// =============================================================================
+// MÓDULO DE FORMULÁRIOS
+// =============================================================================
+const FormModule = {
+    async submitWithRecaptcha(formData, action) {
+        try {
+            // Obter token reCAPTCHA
+            const token = await RecaptchaModule.execute(action);
+            formData.recaptcha_token = token;
+
+            // Enviar dados
+            const response = await fetch(CONFIG.API_URL, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(formData)
+            });
+
+            if (!response.ok) {
+                throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+            }
+
+            return await response.json();
+        } catch (error) {
+            console.error('Erro no envio:', error);
+            throw error;
+        }
+    },
+
+    validateLGPD(consentElementId) {
+        const consent = document.getElementById(consentElementId);
+        if (!consent || !consent.checked) {
+            alert('É necessário concordar com o processamento dos dados pessoais para prosseguir.');
+            return false;
+        }
+        return true;
+    },
+
+    setButtonLoading(button, loading = true) {
+        if (loading) {
+            button.dataset.originalText = button.innerHTML;
+            button.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Enviando...';
+            button.disabled = true;
+        } else {
+            button.innerHTML = button.dataset.originalText;
+            button.disabled = false;
+        }
+    }
+};
+
+// =============================================================================
+// MÓDULO DE ANIMAÇÕES E UI
+// =============================================================================
+const UIModule = {
+    init() {
+        this.initScrollEffects();
+        this.initObserver();
+        this.initMobileMenu();
+        this.initSmoothScroll();
+        this.initModals();
+        this.initWhatsApp();
+    },
+
+    initScrollEffects() {
+        window.addEventListener('scroll', () => {
+            this.updateScrollProgress();
+            this.updateParallax();
+        });
+    },
+
+    updateScrollProgress() {
+        const scrollTop = window.pageYOffset;
+        const docHeight = document.body.scrollHeight - window.innerHeight;
+        const scrollPercent = (scrollTop / docHeight) * 100;
+        const progressBar = document.querySelector('.scroll-progress');
+        if (progressBar) {
+            progressBar.style.width = `${scrollPercent}%`;
+        }
+    },
+
+    updateParallax() {
+        const scrolled = window.pageYOffset;
+        const parallaxElements = document.querySelectorAll('.parallax-bg');
+
+        parallaxElements.forEach(element => {
+            const rate = scrolled * -0.01;
+            element.style.transform = `translateY(${rate}px)`;
+        });
+    },
+
+    initObserver() {
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in, .slide-in-left, .slide-in-right, .scale-in')
+            .forEach(el => observer.observe(el));
+    },
+
+    initMobileMenu() {
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileMenuContent = document.getElementById('mobileMenuContent');
+
+        if (mobileMenu && mobileMenuContent) {
+            mobileMenu.addEventListener('click', () => {
+                mobileMenuContent.classList.toggle('hidden');
+            });
+
+            // Fechar menu ao clicar nos links
+            document.querySelectorAll('.mobile-menu-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenuContent.classList.add('hidden');
+                });
+            });
+        }
+    },
+
+    initSmoothScroll() {
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    },
+
+    initModals() {
+        // Modal functions
+        window.openModal = () => this.showModal('bookingModal');
+        window.closeModal = () => this.hideModal('bookingModal');
+        window.openPrivacyModal = () => this.showModal('privacyModal');
+        window.closePrivacyModal = () => this.hideModal('privacyModal');
+        window.openTermsModal = () => this.showModal('termsModal');
+        window.closeTermsModal = () => this.hideModal('termsModal');
+
+        // Fechar modal ao clicar fora
+        window.addEventListener('click', (e) => {
+            const modals = ['bookingModal', 'privacyModal', 'termsModal'];
+            modals.forEach(modalId => {
+                const modal = document.getElementById(modalId);
+                if (modal && e.target === modal) {
+                    this.hideModal(modalId);
+                }
+            });
+        });
+    },
+
+    showModal(modalId) {
+        const modal = document.getElementById(modalId);
+        if (modal) {
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+    },
+
+    hideModal(modalId) {
+        const modal = document.getElementById(modalId);
+        if (modal) {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+    },
+
+    initWhatsApp() {
+        const whatsappBtn = document.querySelector('.whatsapp-float');
+        if (whatsappBtn) {
+            whatsappBtn.classList.add('show-text');
+            setTimeout(() => {
+                whatsappBtn.classList.remove('show-text');
+            }, CONFIG.WHATSAPP_SHOW_DURATION);
+        }
+    }
+};
+
+// =============================================================================
+// MÓDULO DE UTILITÁRIOS
+// =============================================================================
+const UtilsModule = {
+    init() {
+        this.initDateLimits();
+        this.initPhoneMask();
+        this.triggerInitialAnimations();
+    },
+
+    initDateLimits() {
+        const today = new Date().toISOString().split('T')[0];
+        const dateInputs = ['data', 'modal_data'];
+
+        dateInputs.forEach(inputId => {
+            const input = document.getElementById(inputId);
+            if (input) {
+                input.setAttribute('min', today);
+            }
+        });
+    },
+
+    initPhoneMask() {
+        const phoneInputs = ['telefone', 'modal_telefone'];
+
+        phoneInputs.forEach(inputId => {
+            const input = document.getElementById(inputId);
+            if (input) {
+                input.addEventListener('input', () => this.applyPhoneMask(input));
+            }
+        });
+    },
+
+    applyPhoneMask(input) {
+        let value = input.value.replace(/\D/g, '');
+        value = value.replace(/^(\d{2})(\d)/g, '($1) $2');
+        value = value.replace(/(\d)(\d{4})$/, '$1-$2');
+        input.value = value;
+    },
+
+    triggerInitialAnimations() {
+        const fadeElements = document.querySelectorAll('.fade-in, .slide-in-left, .slide-in-right, .scale-in');
+        fadeElements.forEach((el, index) => {
+            setTimeout(() => {
+                if (el.getBoundingClientRect().top < window.innerHeight) {
+                    el.classList.add('visible');
+                }
+            }, index * 100);
+        });
+    }
+};
+
+// =============================================================================
+// HANDLERS DE FORMULÁRIO
+// =============================================================================
+const FormHandlers = {
+    init() {
+        this.initContactForm();
+        this.initBookingForm();
+    },
+
+    initContactForm() {
+        const form = document.getElementById('contactForm');
+        if (!form) return;
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            if (!FormModule.validateLGPD('consent_processing')) return;
+
+            const submitBtn = form.querySelector('button[type="submit"]');
+            const formData = {
+                nome: document.getElementById('nome').value,
+                email: document.getElementById('email').value,
+                telefone: document.getElementById('telefone').value,
+                servico: document.getElementById('servico').value,
+                data: document.getElementById('data').value,
+                mensagem: document.getElementById('mensagem').value,
+                consent_marketing: document.getElementById('consent_marketing').checked,
+                form_type: 'contato'
+            };
+
+            try {
+                FormModule.setButtonLoading(submitBtn, true);
+                const result = await FormModule.submitWithRecaptcha(formData, 'contact_form');
+
+                if (result.success) {
+                    alert(result.message);
+                    form.reset();
+                } else {
+                    alert(`Erro: ${result.message}`);
+                    console.error('Form error:', result);
+                }
+            } catch (error) {
+                console.error('Network error:', error);
+                alert('Erro de conexão. Verifique sua internet e tente novamente.');
+            } finally {
+                FormModule.setButtonLoading(submitBtn, false);
+            }
+        });
+    },
+
+    initBookingForm() {
+        const form = document.getElementById('bookingForm');
+        if (!form) return;
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            if (!FormModule.validateLGPD('modal_consent')) return;
+
+            const submitBtn = form.querySelector('button[type="submit"]');
+            const formData = {
+                nome: document.getElementById('modal_nome').value,
+                email: document.getElementById('modal_email').value,
+                telefone: document.getElementById('modal_telefone').value,
+                servico: document.getElementById('modal_servico').value,
+                data: document.getElementById('modal_data').value,
+                horario: document.getElementById('modal_horario').value,
+                observacoes: document.getElementById('modal_observacoes').value,
+                marketing: document.getElementById('modal_marketing').checked,
+                form_type: 'agendamento'
+            };
+
+            try {
+                FormModule.setButtonLoading(submitBtn, true);
+                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Processando...';
+
+                const result = await FormModule.submitWithRecaptcha(formData, 'booking_form');
+
+                if (result.success) {
+                    alert(result.message);
+                    form.reset();
+                    window.closeModal();
+                } else {
+                    alert(`Erro: ${result.message}`);
+                    console.error('Form error:', result);
+                }
+            } catch (error) {
+                console.error('Network error:', error);
+                alert('Erro de conexão. Verifique sua internet e tente novamente.');
+            } finally {
+                FormModule.setButtonLoading(submitBtn, false);
+            }
+        });
+    }
+};
+
+// =============================================================================
+// INICIALIZAÇÃO DA APLICAÇÃO
+// =============================================================================
+const App = {
+    init() {
+        console.log('Inicializando aplicação...');
+        console.log('Domínio atual:', window.location.hostname);
+        console.log('Protocolo:', window.location.protocol);
+
+        // Inicializar módulos
+        RecaptchaModule.init();
+        UIModule.init();
+        UtilsModule.init();
+        FormHandlers.init();
+
+        console.log('Aplicação inicializada com sucesso');
+    }
+};
+
+// =============================================================================
+// PONTO DE ENTRADA - VERSÃO OTIMIZADA
+// =============================================================================
+let appInitialized = false;
+
+function initializeApp() {
+    if (appInitialized) return;
+    appInitialized = true;
+    App.init();
+    UIModule.updateScrollProgress();
+}
+
+document.addEventListener('DOMContentLoaded', initializeApp);
+
+// Fallback apenas se necessário
+if (document.readyState === 'complete') {
+    initializeApp();
+}
+</script>
+
+    </body>
+</html>
